@@ -1,0 +1,38 @@
+--- Dynamic Array ---
+Array: [0] | Size: 1 | Capacity: 2
+Array: [0, 1] | Size: 2 | Capacity: 2
+Resizing: 2 -> 4
+Array: [0, 1, 2] | Size: 3 | Capacity: 4
+Array: [0, 1, 2, 3] | Size: 4 | Capacity: 4
+Resizing: 4 -> 8
+Array: [0, 1, 2, 3, 4] | Size: 5 | Capacity: 8
+Array: [0, 1, 2, 3, 4, 5] | Size: 6 | Capacity: 8
+Array: [0, 1, 2, 3, 4, 5, 6] | Size: 7 | Capacity: 8
+Array: [0, 1, 2, 3, 4, 5, 6, 7] | Size: 8 | Capacity: 8
+Resizing: 8 -> 16
+Array: [0, 1, 2, 3, 4, 5, 6, 7, 8] | Size: 9 | Capacity: 16
+Array: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] | Size: 10 | Capacity: 16
+Pop: 9
+Array: [0, 1, 2, 3, 4, 5, 6, 7, 8] | Size: 9 | Capacity: 16
+
+--- Singly Linked List ---
+2 -> 1 -> 3 -> None
+1 -> 3 -> None
+
+--- Doubly Linked List ---
+1 <-> 2 <-> 4 <-> 3 <-> None
+1 <-> 4 <-> 3 <-> None
+
+--- Stack ---
+Pop: 20
+Peek: 10
+
+--- Queue ---
+Dequeue: 1
+Front: 2
+
+--- Parentheses Checker ---
+([]): True
+([)]: False
+(((: False
+Empty: True
